@@ -2,6 +2,10 @@
 
 CLAM (Clustering-Constrained Attention Multiple Instance Learning) tabanlı, Whole Slide Image (WSI) patoloji slaytları üzerinden böbrek kanseri alt tipi sınıflandırması yapan ve açıklanabilir dikkat haritası (attention heatmap) üreten uçtan uca web uygulaması.
 
+
+## Proje Posteri
+![Proje Posteri](poster.png)
+
 ---
 
 ##  Mimari & Port Tanımları
