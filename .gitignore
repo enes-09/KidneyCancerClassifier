@@ -1,0 +1,26 @@
+# Python / ML Servisi & Model Ağırlıkları
+*.pth
+*.pt
+*.onnx
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Java / Spring Boot
+target/
+.mvn/
+*.class
+.project
+.classpath
+.settings/
+
+# Node / React (Frontend içinde olsa da garantiye alıyoruz)
+node_modules/
+dist/
+
+# IDE & İşletim Sistemi
+.idea/
+.vscode/
+.DS_Store
