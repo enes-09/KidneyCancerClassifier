@@ -44,7 +44,7 @@ The training workflow includes patch extraction, color normalization, feature ex
 
 ## Local setup
 
-Prerequisites are Python 3.9+, JDK 17+, Maven 3.6+ and Node.js 18+ with npm. Model weights must be available before the inference service can start.
+Prerequisites are Python 3.9+, JDK 17+, Maven 3.6+ and Node.js 20.19+ (20.x) or 22.12+ with npm. Model weights must be available before the inference service can start.
 
 Place the required .pth files from the training-materials folder in `ml-service/models/`.
 
@@ -69,7 +69,7 @@ mvn spring-boot:run
 **React frontend**
 
 ```bash
-cd "frontend/Yeni klasör"
+cd frontend
 npm install
 npm run dev
 ```
