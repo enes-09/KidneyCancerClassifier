@@ -24,3 +24,8 @@ dist/
 .idea/
 .vscode/
 .DS_Store
+
+# Repository archives
+backend/Backend.zip
+frontend/frontend.zip
+ml-service/ml-service.zip
